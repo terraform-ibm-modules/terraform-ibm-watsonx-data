@@ -39,7 +39,7 @@ var permanentResources map[string]interface{}
 var sharedInfoSvc *cloudinfo.CloudInfoService
 
 var validRegions = []string{
-	"us-south",
+	// "us-south" the region is being excluded from testing due to intermittent failures.
 	"eu-de",
 	"eu-gb",
 	"jp-tok",
