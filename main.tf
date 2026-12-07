@@ -72,9 +72,9 @@ resource "ibm_resource_instance" "data_instance" {
   tags              = var.resource_tags
 
   timeouts {
-    create = "15m"
-    update = "15m"
-    delete = "15m"
+    create = "30m"
+    update = "30m"
+    delete = "30m"
   }
 
   parameters = {
